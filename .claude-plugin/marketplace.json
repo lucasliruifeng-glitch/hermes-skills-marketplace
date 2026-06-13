@@ -1,0 +1,23 @@
+{
+  "name": "hermes-skills",
+  "owner": {
+    "name": "liruifeng"
+  },
+  "metadata": {
+    "description": "Local marketplace bundling selected NousResearch/hermes-agent skills (pinned commit cc14b74) for use through the Claude plugin system.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hermes-skills",
+      "source": "./",
+      "description": "humanizer, ideation, research-paper-writing, claude-design, sketch — ported from hermes-agent @ cc14b74.",
+      "version": "1.0.0",
+      "author": {
+        "name": "liruifeng (local packaging)"
+      },
+      "license": "MIT",
+      "keywords": ["writing", "ideation", "research", "design", "creative"]
+    }
+  ]
+}

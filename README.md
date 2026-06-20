@@ -1,10 +1,12 @@
 # hermes-skills marketplace
 
-A Claude Code plugin marketplace bundling five skills ported from
+A Claude Code plugin marketplace bundling selected Hermes skills. Most skills
+are ported from
 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-(pinned commit `cc14b74718aaab8f3dc69c004b4dccf67077a1e1`), repackaged so they load
-through the plugin/marketplace system — including isolated environments like Cowork
-that cannot read the host `~/.claude` directory.
+(pinned commit `cc14b74718aaab8f3dc69c004b4dccf67077a1e1`), with Hermes Tweet
+included as a native Hermes Agent X/Twitter plugin skill. They are repackaged so
+they load through the plugin/marketplace system, including isolated environments
+like Cowork that cannot read the host `~/.claude` directory.
 
 ## Skills
 
@@ -15,6 +17,7 @@ that cannot read the host `~/.claude` directory.
 | `hermes-skills:research-paper-writing` | Write ML papers for NeurIPS/ICML/ICLR (design → submit) |
 | `hermes-skills:claude-design` | Design one-off HTML artifacts (landing, deck, prototype) |
 | `hermes-skills:sketch` | Throwaway HTML mockups: 2–3 design variants to compare |
+| `hermes-skills:hermes-tweet` | Use Hermes Tweet for X/Twitter reads and approval-gated actions |
 
 ## Install (Claude Code / Cowork)
 
@@ -28,5 +31,7 @@ Then enable the plugin and restart the session. The skills appear under the
 
 ## License
 
-The bundled skills are MIT-licensed, ported from hermes-agent. Each skill keeps its
-original `SKILL.md` and (where present) `LICENSE`.
+The bundled skills are MIT-licensed. The original Hermes Agent skills are ported
+from hermes-agent, and Hermes Tweet is packaged from
+[Xquik-dev/hermes-tweet](https://github.com/Xquik-dev/hermes-tweet). Each skill
+keeps its original `SKILL.md` and (where present) `LICENSE`.

@@ -1,7 +1,7 @@
 {
   "name": "hermes-skills",
-  "version": "1.0.0",
-  "description": "Curated skills ported from NousResearch/hermes-agent (pinned commit cc14b74): humanizer, ideation, research-paper-writing, claude-design, sketch. Locally packaged so they load through the plugin/marketplace system.",
+  "version": "1.1.0",
+  "description": "Curated Hermes skills: humanizer, ideation, research-paper-writing, claude-design, sketch, and hermes-tweet. Locally packaged so they load through the plugin/marketplace system.",
   "author": {
     "name": "liruifeng (local packaging)"
   },
@@ -15,7 +15,10 @@
     "paper-writing",
     "design",
     "sketch",
-    "creative"
+    "creative",
+    "xquik",
+    "twitter",
+    "social-media"
   ],
   "skills": [
     "./skills/"
